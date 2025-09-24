@@ -1,0 +1,15 @@
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\bin\Debug\Mesa de Debate.exe.config
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\bin\Debug\Mesa de Debate.exe
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\bin\Debug\Mesa de Debate.pdb
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\bin\Debug\DataSerializers.dll
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\bin\Debug\DataSerializers.pdb
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.csproj.AssemblyReference.cache
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa_de_Debate.Form1.resources
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa_de_Debate.Properties.Resources.resources
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.csproj.GenerateResource.cache
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.csproj.CoreCompileInputs.cache
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de .BA8E0314.Up2Date
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.exe
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.pdb
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa de Debate.exe.config
+C:\Users\Ing wilson\source\repos\Mesa de Debate\Mesa de Debate\obj\Debug\Mesa_de_Debate.Email.resources

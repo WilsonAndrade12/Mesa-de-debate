@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Mesa de Debate", "Mesa de Debate\Mesa de Debate.csproj", "{E5B34B6A-EA4F-4375-85F5-DCEC94AE9B14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DataSerializers", "DataSerializers\DataSerializers.csproj", "{17024F99-C7CF-4E5D-BD24-D8A0484D47B4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E5B34B6A-EA4F-4375-85F5-DCEC94AE9B14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5B34B6A-EA4F-4375-85F5-DCEC94AE9B14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5B34B6A-EA4F-4375-85F5-DCEC94AE9B14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5B34B6A-EA4F-4375-85F5-DCEC94AE9B14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{17024F99-C7CF-4E5D-BD24-D8A0484D47B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{17024F99-C7CF-4E5D-BD24-D8A0484D47B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{17024F99-C7CF-4E5D-BD24-D8A0484D47B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{17024F99-C7CF-4E5D-BD24-D8A0484D47B4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {86E0585C-B6C7-4E40-A2FE-65577613F7CB}
+	EndGlobalSection
+EndGlobal
